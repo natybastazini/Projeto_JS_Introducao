@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto JavaScript Introdução</title>
+</head>
+<body>
+    <h1>Aprender a utilizar a linguagem de programação JavaScript</h1>
+
+    <p id="Parag01">Paragráfo escrito dentro da interface do VSCode!!</p>
+
+    <div id="Calculadora">
+        <input type="text">
+    </div>
+
+    <!-- Utilizando JavaScript Interno -->
+    <script>
+        // Abrir uma mensagem iniciar para o usuário
+        alert("Bem-vindo a programação JavaScript!✅")
+
+        // Alterar o conteúdo de um elemento HTML, neste exemplo, selecionar elemento pelo ID. 
+        const varParag01 = document.getElementById("Parag01")
+
+        console.log("Conteúdo do paragráfo antes de ser alterado: " + varParag01.innerText)
+
+        varParag01.innerHTML = "Texto alterado através do código <strong> JavaScript </strong>!!"
+
+        // Utilizar impressão de conteúdo no console log do navegador, uma das formas de debug/analisar código.
+        console.log("Mostrar este texto dentro da área de log do navegador/browser!")
+     
+
+
+    </script>
+
+    <!-- Utilizando arquivo JavaScript Externo -->
+     <script src="./js/script.js"></script>
+</body>
+</html>
